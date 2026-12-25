@@ -1,0 +1,6 @@
+{
+  "name": "WaveShield Lab",
+  "description": "反 OCR 与多模态视觉识别扰动实验台：支持正弦波纹几何畸变、ViT Patch 高频干扰、弹性形变、像素差异分析、压缩鲁棒性模拟与多模态大模型实时测试。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
